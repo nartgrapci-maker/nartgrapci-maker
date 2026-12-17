@@ -5,7 +5,11 @@ Computer Science student at the **University of Prishtina** (FSHMN), based in Pr
 I build **backend systems**, mostly in **Java**, and I'm exploring **distributed systems** and **DevOps**. I like understanding how things work under the hood, so I tend to build them from scratch.
 
 ### 🔨 Currently building
-**[raft-kv](https://github.com/nartgrapci-maker/raft-kv)**: a distributed key-value store built on the Raft consensus algorithm, written from scratch with Java sockets and threads. Leader election works; log replication is in progress. Coming later: an HTTP API, a live dashboard, and a chaos mode that kills nodes so you can watch the cluster recover.
+**[raft-kv](https://github.com/nartgrapci-maker/raft-kv)**: a distributed key-value store built on the Raft consensus algorithm, written from scratch with Java sockets and threads. Leader election and log replication work: writes are committed once a majority has them, and a restarted node catches up automatically. Coming next: an HTTP API with Spring Boot, then a live dashboard and a chaos mode that kills nodes so you can watch the cluster recover.
+
+### 🌐 Distributed systems projects
+- **[Task Battle System](https://github.com/nartgrapci-maker/Task-Battle-System)** (team of 3): a real-time quiz battle between players on different laptops. Four independent Java services talk over **sockets** and **Java RMI**, with live scoreboards, two tasks open at once, heartbeat-based disconnect detection, and a Swing GUI
+- **[Konsultimet](https://github.com/nartgrapci-maker/Konsultime-Consulting-System-)** (team of 3): a client–server system for booking consultation hours with professors. Thread-pool server, synchronized booking logic so two students can never take the same slot, SQLite storage, SHA-256 password hashing, an audit log, and a JavaFX client that updates live
 
 ### 📂 Other projects
 - **[HybridWatch](https://github.com/elmondvishi-dotcom/hybridwatch)** (EDTH Pristina defense-tech hackathon, team of 4): an AI-powered OSINT tool that groups online posts about the Western Balkans into narratives and flags coordinated disinformation campaigns, explaining why each alert was raised. My part was the detection model, which I built with AI-assisted coding, and testing it on thousands of posts across a simulated scenario of 200 events
@@ -15,7 +19,7 @@ I build **backend systems**, mostly in **Java**, and I'm exploring **distributed
 - **[UBT University 2.0](https://github.com/nartgrapci-maker/UBT-University-2.0-Project)**: UX research and a redesign prototype for a university website
 
 ### 🧰 Tools I use
-Java · SQL (MySQL/MariaDB) · Python · HTML/CSS · JavaScript · Git
+Java (sockets, threads, RMI, JavaFX, Swing) · SQL (MySQL/MariaDB, SQLite) · Python · HTML/CSS · JavaScript · React · Git
 
 ### 🌱 Currently learning
 - **DevOps:** Docker, Linux and bash, CI with GitHub Actions
